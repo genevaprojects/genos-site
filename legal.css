@@ -1,0 +1,49 @@
+/* Same locally bundled typefaces and sage colours as Gen OS Settings. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/genos/fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/genos/fonts/manrope-latin-wght-normal.woff2") format("woff2");
+}
+
+:root {
+  font: 400 18px/1.65 "DM Sans", sans-serif;
+  color: #273a30;
+  background: #f4f5f0;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 44rem; margin: 2.5rem auto; padding: 2rem; background: #fff; border: 1px solid #e2e6dc; border-radius: 1rem; }
+header { padding-bottom: 1rem; border-bottom: 1px solid #e2e6dc; }
+h1, h2 { font-family: "Manrope", sans-serif; line-height: 1.35; letter-spacing: -0.02em; }
+h1 { margin: 0.5rem 0; font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 750; }
+h2 { margin: 0 0 0.5rem; font-size: 1.2rem; font-weight: 750; }
+p { margin: 0.5rem 0 1rem; }
+section { margin-top: 2rem; scroll-margin-top: 1.5rem; }
+.eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; }
+.updated { color: #58675d; font-size: 0.9rem; }
+nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; }
+a { color: #294d3f; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid #4f6d37; outline-offset: 4px; border-radius: 2px; }
+.placeholder { overflow-wrap: anywhere; }
+
+@media (max-width: 600px) {
+  main { margin: 0; padding: 1.5rem 1.1rem 2rem; border: 0; border-radius: 0; }
+}
+
+@media print {
+  :root { font-size: 12pt; background: #fff; }
+  main { max-width: none; margin: 0; padding: 0; border: 0; }
+}

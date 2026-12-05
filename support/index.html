@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact, backups, signing out, deleting your account and reminders for Gen OS.">
+  <meta name="robots" content="index, follow">
+  <title>Support | Gen OS</title>
+  <link rel="canonical" href="https://genevaprojects.com/genos/support">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gen OS">
+  <meta property="og:title" content="Support | Gen OS">
+  <meta property="og:description" content="Contact, backups, signing out, deleting your account and reminders for Gen OS.">
+  <meta property="og:url" content="https://genevaprojects.com/genos/support">
+  <link rel="icon" href="/genos/favicon.svg" type="image/svg+xml">
+  <style>
+/* Same locally bundled typefaces and sage colours as Gen OS Settings. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/genos/fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/genos/fonts/manrope-latin-wght-normal.woff2") format("woff2");
+}
+
+:root {
+  font: 400 18px/1.65 "DM Sans", sans-serif;
+  color: #273a30;
+  background: #f4f5f0;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 44rem; margin: 2.5rem auto; padding: 2rem; background: #fff; border: 1px solid #e2e6dc; border-radius: 1rem; }
+header { padding-bottom: 1rem; border-bottom: 1px solid #e2e6dc; }
+h1, h2 { font-family: "Manrope", sans-serif; line-height: 1.35; letter-spacing: -0.02em; }
+h1 { margin: 0.5rem 0; font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 750; }
+h2 { margin: 0 0 0.5rem; font-size: 1.2rem; font-weight: 750; }
+p { margin: 0.5rem 0 1rem; }
+section { margin-top: 2rem; scroll-margin-top: 1.5rem; }
+.eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; }
+.updated { color: #58675d; font-size: 0.9rem; }
+nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; }
+a { color: #294d3f; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid #4f6d37; outline-offset: 4px; border-radius: 2px; }
+.placeholder { overflow-wrap: anywhere; }
+
+@media (max-width: 600px) {
+  main { margin: 0; padding: 1.5rem 1.1rem 2rem; border: 0; border-radius: 0; }
+}
+
+@media print {
+  :root { font-size: 12pt; background: #fff; }
+  main { max-width: none; margin: 0; padding: 0; border: 0; }
+}
+
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Gen OS · Geneva Projects Sdn Bhd</p>
+      <h1>Support</h1>
+      <p class="updated">Updated <time datetime="2026-12-05">5 December 2026</time></p>
+      <nav aria-label="Gen OS pages">
+        <a href="#contact">Contact</a>
+        <a href="/genos/about">About Gen OS</a>
+        <a href="/genos/privacy">Privacy Policy</a>
+        <a href="/genos/terms">Terms of Service</a>
+      </nav>
+    </header>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Gen OS support contact: <a href="mailto:genyik7@gmail.com">genyik7@gmail.com</a></p>
+      <p>Tell us what you were doing, what you expected, and what happened instead. The app version and your device model help. Do not send passwords or private records.</p>
+    </section>
+    <section aria-labelledby="backups">
+      <h2 id="backups">Back up your records</h2>
+      <p>Your planner is saved on your device, not in an account. Use Settings to export a backup and keep it somewhere safe. Challenges progress is saved to your account when you are signed in. We cannot restore your planner records for you.</p>
+    </section>
+    <section aria-labelledby="signout">
+      <h2 id="signout">Signing out</h2>
+      <p>Signing out (More &gt; Account &gt; Sign out) clears Gen OS data from your device, including your planner records. Your challenges stay in your account. Export a backup first if you want to keep your planner.</p>
+    </section>
+    <section aria-labelledby="delete">
+      <h2 id="delete">Delete your account or data</h2>
+      <p>To delete your Challenges account, see <a href="/genos/delete-account">Delete your account</a>. To remove only the records on this device, use Settings and choose &ldquo;Delete all data on this device&rdquo;. Backup files you exported are not deleted.</p>
+    </section>
+    <section aria-labelledby="reminders">
+      <h2 id="reminders">Reminders</h2>
+      <p>Reminders are scheduled on your device. Gen OS asks for notification permission when you turn reminders on. If reminders do not appear, check the notification settings for Gen OS on your device.</p>
+    </section>
+    <section aria-labelledby="more">
+      <h2 id="more">More information</h2>
+      <p>Read <a href="/genos/about">About Gen OS</a>, the <a href="/genos/privacy">Privacy Policy</a> and the <a href="/genos/terms">Terms of Service</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
